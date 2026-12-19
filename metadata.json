@@ -1,0 +1,7 @@
+{
+  "name": "¿Quién Quiere Ser Smart?",
+  "description": "Juego interactivo de ¿Quién Quiere Ser Smart? enfocado en normatividad del sector eléctrico y servicios públicos domiciliarios (Ley 142 de 1994, CREG 108 de 1997, Constitución Política) con ruleta de participantes, temporizador de 90s, comodines por ruleta y tablero de récords.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
